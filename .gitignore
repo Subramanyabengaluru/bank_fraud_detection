@@ -1,0 +1,24 @@
+# Build artifacts
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS / WSL
+.DS_Store
+Thumbs.db
+
+# Env & secrets
+.env
+.env.*
+*.log
