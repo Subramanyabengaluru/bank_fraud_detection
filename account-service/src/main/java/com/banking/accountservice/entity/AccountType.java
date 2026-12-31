@@ -5,5 +5,7 @@ package com.banking.accountservice.entity;
  */
 public enum AccountType {
     
-    SAVINGS, CURRENT, FIXED_DEPOSIT, RECURRING_DEPOSIT
+    SAVINGS,
+    CURRENT,
+    FIXED_DEPOSIT
 }
