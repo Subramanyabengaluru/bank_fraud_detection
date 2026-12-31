@@ -1,0 +1,38 @@
+package com.banking.fraud_detection_service.service;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.kafka.annotation.KafkaListener;
+import org.springframework.messaging.handler.annotation.Payload;
+import org.springframework.stereotype.Service;
+
+import java.util.Map;
+
+@Service
+@Slf4j
+@RequiredArgsConstructor
+public class FraudDetectionEventConsumer {
+
+    private final FraudDetectionService fraudDetectionService;
+
+    /**
+     * Listen's to transaction.initiated topic
+     * Every transaction goes through fraud detection check before completing
+     * @param payload
+     */
+    @KafkaListener(topics = "transaction.initiated", groupId = "fraud-detection-service")
+    public void consumerTransactionInitiated(
+            @Payload Map<String,Object> payload ){
+
+        log.info("Received Transaction Initiated Event with transaction ID : {}",
+                payload.get("transactionId"));
+
+        try{
+
+
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
+    }
+}
