@@ -10,7 +10,6 @@ import java.math.BigDecimal;
 public interface AccountServiceClient {
 
     @GetMapping("/api/v1/accounts/{accountNumber}/balance")
-    BigDecimal getBalance(
-            @PathVariable String accountNumber);
+    BigDecimal getBalance( @PathVariable String accountNumber);
 
 }
